@@ -5,4 +5,4 @@ Migration erstellen:\
 ***
 
 Datenbank update:\
-`dotnet ef database update --project Persistence --startup-project Tischreservierung`
+`dotnet ef database update --project Persistence --startup-project WebApi`
